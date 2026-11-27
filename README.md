@@ -18,7 +18,7 @@
 
 **Get started with our Bot 🤖**:
 
-[![WhatsApp Bot](https://img.shields.io/badge/Start_on_WhatsApp-%2325D366.svg?style=flat&logo=whatsapp&logoColor=white)](https://wa.me/5491164629653)
+[Start on WhatsApp](https://wa.me/5491164629653)
 
 
 **Components**:
@@ -95,4 +95,4 @@ bun install
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/chatterpay)
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?style=flat&logo=facebook&logoColor=white)](https://www.facebook.com/chatterpay)
 [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?style=flat&logo=youtube&logoColor=white)](https://www.youtube.com/@chatterpay)
-[![WhatsApp Community](https://img.shields.io/badge/WhatsApp_Community-%2325D366.svg?style=flat&logo=whatsapp&logoColor=white)](https://chat.whatsapp.com/HZJrBEUYyoF8FtchfJhzmZ)
+[WhatsApp Community](https://chat.whatsapp.com/HZJrBEUYyoF8FtchfJhzmZ)
